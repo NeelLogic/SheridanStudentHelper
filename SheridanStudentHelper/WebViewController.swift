@@ -36,4 +36,11 @@ class WebViewController: UIViewController, WKNavigationDelegate {
         activityIndicator.isHidden = true
         activityIndicator.stopAnimating()
     }
+
+    func webView(_ webView: WKWebView,
+                 didFail navigation: WKNavigation!,
+                 withError error: Error) {
+        activityIndicator.isHidden = true
+        activityIndicator.stopAnimating()
+    }
 }
